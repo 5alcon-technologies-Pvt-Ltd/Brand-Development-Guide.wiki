@@ -129,3 +129,7 @@ The solution to the above-listed problem.
 
 # Naming
 
+1. LensSnap
+1. SceneGuy/Boy
+1. Mymoment
+1. 
