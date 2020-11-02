@@ -132,4 +132,9 @@ The solution to the above-listed problem.
 1. LensSnap
 1. SceneGuy/Boy
 1. Mymoment
-1. 
+1. Phouse
+1. mediva
+1. Actic
+1. Snapix
+1. photab
+1. fotage
